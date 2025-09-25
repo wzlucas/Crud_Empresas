@@ -1,0 +1,49 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #F5F5F5;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #FF6F00, #6A1B9A);
+}
+
+.navbar-brand {
+    color: white;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #6A1B9A;
+    border-color: #6A1B9A;
+}
+
+.btn-primary:hover {
+    background-color: #FF6F00;
+    border-color: #FF6F00;
+}
+
+.btn-success {
+    background-color: #FF6F00;
+    border-color: #FF6F00;
+}
+
+.btn-success:hover {
+    background-color: #6A1B9A;
+    border-color: #6A1B9A;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #FFF3E0;
+}
+
+footer {
+    background-color: #6A1B9A;
+    color: white;
+    padding: 10px;
+}
+
+h3 {
+    color: #FF6F00;
+}
+
+
